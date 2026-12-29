@@ -40,6 +40,7 @@
 ## Observability & Eval
 - **LangSmith**, **Langfuse**, **Phoenix (Arize)** — tracing & eval.
 - Cost/latency tracking, regression suites.
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Compare two local n8n mission fixtures and inspect which recorded counts changed.
 
 ## Papers
 - *ReAct: Reasoning + Acting* (Yao et al.)
